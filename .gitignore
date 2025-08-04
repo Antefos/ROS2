@@ -39,3 +39,11 @@
 
 # debug information files
 *.dwo
+
+build/
+install/
+log/
+
+# VS Code IntelliSense database files (exclude these)
+.vscode/browse.vc.db*
+.vscode/ipch/
